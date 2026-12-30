@@ -1,0 +1,28 @@
+# Build outputs and local configuration
+node_modules/
+**/build/
+out/
+*.idsig
+*.log
+.env
+.env.*
+local.properties
+.DS_Store
+.idea/
+.gradle/
+
+# Keep signing and pairing material private
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+*.pfx
+*.crt
+*.der
+pass
+secret
+pair.html
+.usage-dial/
+.codex/
+auth.json
