@@ -1,0 +1,10 @@
+<resources>
+<style name="App" parent="android:style/Theme.Material.NoActionBar">
+ <item name="android:fontFamily">sans</item>
+ <item name="android:windowBackground">#0D1016</item>
+ <item name="android:colorAccent">#65F1CF</item>
+ <item name="android:windowLightStatusBar">false</item>
+ <item name="android:navigationBarColor">#0D1016</item>
+</style>
+<string name="description">ChatGPT and Codex limits with reset timers. Pair with the desktop helper for automatic updates.</string>
+</resources>
